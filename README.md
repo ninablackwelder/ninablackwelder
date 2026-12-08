@@ -2,7 +2,9 @@
 
 I run operations, and I build the tools that make them run smoothly. I take work that lives in spreadsheets, inboxes and people's heads and turn it into simple systems a team actually uses.
 
-**What I've built** (the code stays private, but I'm glad to walk you through a demo)
+**What I've built** (client code stays private; public demos are in my [portfolio](https://github.com/ninablackwelder/portfolio))
+
+- **Event photo drop for a community organization.** One shareable link where guests send their event photos, with organizer approval before anything appears on the public website or in the members-only photo book. [Try the live demo](https://ninablackwelder.github.io/portfolio/event-photo-drop/).
 
 - **Client operations portal for a leadership consultancy.** One contact list with each person's full history, program tracking, email campaigns, invoices built from program records, and a monthly contractor pay run. It replaced three separate tools.
 - **Back office for a small boutique retail business.** A secure staff portal, inventory sync from the point-of-sale system, and business email and DNS, each with a written runbook.
